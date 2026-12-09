@@ -1,0 +1,230 @@
+1
+00:00:00,000 --> 00:00:06,779
+Olá! Neste vídeo você vai aprender o básico para usar planilhas no trabalho.
+
+2
+00:00:06,829 --> 00:00:14,107
+Vamos usar o Excel como exemplo, mas quase tudo funciona igual no Google Planilhas.
+
+3
+00:00:14,157 --> 00:00:17,107
+Primeiro, vamos conhecer as partes da tela.
+
+4
+00:00:17,157 --> 00:00:24,150
+Esta é a tela do Excel. Cada arquivo do Excel é chamado de "pasta de trabalho".
+
+5
+00:00:24,200 --> 00:00:31,264
+No topo fica a Faixa de Opções: são os botões para formatar, inserir e calcular.
+
+6
+00:00:31,314 --> 00:00:38,736
+Cada guia (Página Inicial, Inserir, Dados...) mostra um conjunto diferente de botões.
+
+7
+00:00:38,786 --> 00:00:43,993
+As colunas são identificadas por letras: A, B, C, D...
+
+8
+00:00:44,043 --> 00:00:49,179
+E as linhas são identificadas por números: 1, 2, 3...
+
+9
+00:00:49,229 --> 00:00:56,793
+Cada quadradinho é uma célula. O nome dela junta a letra da coluna e o número da linha.
+
+10
+00:00:56,843 --> 00:01:02,479
+O nome da célula selecionada aparece aqui, na Caixa de Nome.
+
+11
+00:01:02,529 --> 00:01:09,379
+Na Barra de Fórmulas você vê e edita o que está dentro da célula selecionada.
+
+12
+00:01:09,429 --> 00:01:17,064
+Lá embaixo ficam as abas. Clique no + para criar outra planilha dentro do mesmo arquivo.
+
+13
+00:01:17,114 --> 00:01:20,064
+Agora vamos montar uma tabela simples.
+
+14
+00:01:20,114 --> 00:01:25,107
+Para digitar, é só clicar em uma célula e escrever.
+
+15
+00:01:25,157 --> 00:01:30,507
+Aperte Tab para confirmar e ir para a célula da direita.
+
+16
+00:01:30,557 --> 00:01:36,264
+Ou aperte Enter para confirmar e descer para a próxima linha.
+
+17
+00:01:36,314 --> 00:01:45,284
+Agora é só preencher os dados de cada produto, linha por linha.
+
+18
+00:01:45,334 --> 00:01:54,470
+Repare: textos ficam alinhados à esquerda e números à direita. Assim você sabe que o Excel
+entendeu o número.
+
+19
+00:01:54,520 --> 00:02:01,870
+O texto "Calculadora científica" ficou cortado, porque a coluna A é estreita demais.
+
+20
+00:02:01,920 --> 00:02:08,913
+Para ajustar, dê dois cliques na divisa entre as letras A e B, lá no cabeçalho.
+
+21
+00:02:08,963 --> 00:02:17,456
+Errou alguma coisa? Aperte Ctrl + Z para desfazer. Para corrigir, clique na célula e digite de
+novo.
+
+22
+00:02:17,506 --> 00:02:20,456
+Agora vamos deixar a tabela mais bonita e fácil de ler.
+
+23
+00:02:20,506 --> 00:02:26,999
+Para selecionar várias células, clique e arraste o mouse por cima delas.
+
+24
+00:02:27,049 --> 00:02:33,613
+Com os títulos selecionados, clique em N (Negrito) para destacar o texto.
+
+25
+00:02:33,663 --> 00:02:40,513
+Use o balde de tinta (Cor de Preenchimento) para colorir o fundo das células.
+
+26
+00:02:40,563 --> 00:02:47,270
+Agora selecione os preços e clique em Moeda para mostrar os valores com R$.
+
+27
+00:02:47,320 --> 00:02:54,813
+Agora a parte mais importante: as fórmulas. É aqui que o Excel faz as contas por você.
+
+28
+00:02:54,863 --> 00:03:02,927
+Vamos calcular o Total de cada produto, que é a Quantidade vezes o Preço. Clique na célula
+D2.
+
+29
+00:03:02,977 --> 00:03:09,041
+Toda fórmula começa com o sinal de igual (=). Digite o = primeiro.
+
+30
+00:03:09,091 --> 00:03:16,441
+Clique na quantidade (B2), digite * (que é o sinal de vezes) e clique no preço (C2).
+
+31
+00:03:16,491 --> 00:03:23,341
+Aperte Enter e pronto: o Excel calcula sozinho! 10 vezes R$ 2,50 dá R$ 25,00.
+
+32
+00:03:23,391 --> 00:03:30,599
+Estes são os sinais usados nas contas: + soma, - subtrai, * multiplica e / divide.
+
+33
+00:03:30,649 --> 00:03:38,070
+Para repetir a fórmula nas outras linhas, use o quadradinho verde no canto da célula.
+
+34
+00:03:38,120 --> 00:03:44,899
+Clique nele e arraste para baixo. A fórmula é copiada para as outras linhas.
+
+35
+00:03:44,949 --> 00:03:52,656
+Repare que o Excel ajusta a fórmula sozinho para cada linha: na linha 3 ela virou =B3*C3.
+
+36
+00:03:52,706 --> 00:03:59,984
+E se você mudar um número, o total se atualiza na hora. Veja: trocando 10 por 12...
+
+37
+00:04:00,034 --> 00:04:03,184
+O Excel também tem funções prontas. A mais usada é a SOMA.
+
+38
+00:04:03,234 --> 00:04:09,870
+Vamos somar todos os totais. Primeiro, escreva "Total geral" na célula A6.
+
+39
+00:04:09,920 --> 00:04:17,341
+Na célula D6, digite =SOMA( e selecione de D2 até D5 com o mouse. Depois feche com ).
+
+40
+00:04:17,391 --> 00:04:24,670
+Aperte Enter: aparece a soma de todos os produtos. D2:D5 quer dizer "de D2 até D5".
+
+41
+00:04:24,720 --> 00:04:31,856
+Dica: o botão AutoSoma (Σ) faz essa mesma soma automaticamente, com um clique só.
+
+42
+00:04:31,906 --> 00:04:40,184
+Outras funções muito usadas são MÉDIA, MÁXIMO e MÍNIMO. Elas funcionam do mesmo jeito
+que a SOMA.
+
+43
+00:04:40,234 --> 00:04:43,184
+Com muitos dados, é útil ordenar e filtrar a tabela.
+
+44
+00:04:43,234 --> 00:04:48,184
+Selecione a tabela e clique na guia Dados.
+
+45
+00:04:48,234 --> 00:04:53,870
+Clique em Filtro. Aparecem setinhas nos títulos das colunas.
+
+46
+00:04:53,920 --> 00:05:00,484
+Clique na setinha de Total e escolha "Classificar do Maior para o Menor".
+
+47
+00:05:00,534 --> 00:05:06,884
+Pronto! Agora os produtos estão em ordem, do maior total para o menor.
+
+48
+00:05:06,934 --> 00:05:15,427
+A setinha também deixa você escolher só os itens que quer ver. Para tirar, clique em Filtro de
+novo.
+
+49
+00:05:15,477 --> 00:05:18,427
+Um gráfico ajuda a enxergar os números de um jeito visual.
+
+50
+00:05:18,477 --> 00:05:25,899
+Com a tabela selecionada, vá na guia Inserir e escolha um gráfico, como o de Colunas.
+
+51
+00:05:25,949 --> 00:05:32,727
+O gráfico aparece na hora. E se os números mudarem, ele se atualiza sozinho.
+
+52
+00:05:32,777 --> 00:05:35,727
+Para terminar: como salvar e alguns atalhos úteis.
+
+53
+00:05:35,777 --> 00:05:44,556
+Salve sempre! No Excel, clique em Arquivo e depois em Salvar. No Google Planilhas, tudo é
+salvo sozinho.
+
+54
+00:05:44,606 --> 00:05:51,056
+Estes atalhos de teclado vão te ajudar muito no dia a dia.
+
+55
+00:05:51,106 --> 00:05:59,056
+Recapitulando tudo o que você aprendeu hoje.
+
+56
+00:05:59,106 --> 00:06:05,056
+Pratique um pouquinho todo dia e logo você vai estar craque. Boa sorte no trabalho novo!
+
