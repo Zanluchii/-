@@ -1047,7 +1047,7 @@ def build_steps():
 
     # Introdução
     sec = 'Introdução'
-    add(sec, 'Olá! Neste vídeo você vai aprender o básico para usar planilhas no trabalho.',
+    add(sec, 'Olá! Vamos aprender o básico para usar planilhas no trabalho.',
         [TITLE('Planilhas para iniciantes', 'O básico do Excel (e vale também para o Google Planilhas)')])
     add(sec, 'Vamos usar o Excel como exemplo, mas quase tudo funciona igual no Google Planilhas.',
         [TITLE('Planilhas para iniciantes', 'O básico do Excel (e vale também para o Google Planilhas)')])
@@ -1204,7 +1204,7 @@ def build_steps():
     add(sec, 'Para terminar: como salvar e alguns atalhos úteis.', [TITLE('8. Salvando e atalhos')], dur=3)
     add(sec, 'Salve sempre! No Excel, clique em Arquivo e depois em Salvar. No Google Planilhas, tudo é salvo sozinho.',
         [M(0.2, 1.2, 'tab:Arquivo'), HL(1.2, 'tab:Arquivo'), CO(1.2, 'tab:Arquivo', 'Arquivo > Salvar', 'right')])
-    add(sec, 'Estes atalhos de teclado vão te ajudar muito no dia a dia.', [PANEL(0.1, PANEL_KEYS)], dur=6.5)
+    add(sec, 'Ctrl + C copia, Ctrl + V cola, Ctrl + X recorta e Ctrl + Z desfaz. No Excel em português, Ctrl + B salva e Ctrl + N deixa em negrito.', [PANEL(0.1, PANEL_KEYS)])
 
     # Resumo
     sec = 'Resumo'
@@ -1212,6 +1212,94 @@ def build_steps():
     add(sec, 'Pratique um pouquinho todo dia e logo você vai estar craque. Boa sorte no trabalho novo!',
         [TITLE('Você consegue!', 'Pratique um pouquinho todo dia. Boa sorte no trabalho novo!')], dur=6)
     return steps
+
+
+SAY = {
+    'Esta é a tela do Excel. Cada arquivo do Excel é chamado de "pasta de trabalho".':
+        'Esta é a tela do Excel. Cada arquivo do Excel é chamado de pasta de trabalho.',
+    'Cada guia (Página Inicial, Inserir, Dados...) mostra um conjunto diferente de botões.':
+        'Cada guia, como Página Inicial, Inserir e Dados, mostra um conjunto diferente de botões.',
+    'As colunas são identificadas por letras: A, B, C, D...': 'As colunas são identificadas por letras: A, B, C, D, e assim por diante.',
+    'E as linhas são identificadas por números: 1, 2, 3...': 'E as linhas são identificadas por números: um, dois, três...',
+    'Lá embaixo ficam as abas. Clique no + para criar outra planilha dentro do mesmo arquivo.':
+        'Lá embaixo ficam as abas. Clique no sinal de mais para criar outra planilha dentro do mesmo arquivo.',
+    'O texto "Calculadora científica" ficou cortado, porque a coluna A é estreita demais.':
+        'O texto Calculadora científica ficou cortado, porque a coluna A é estreita demais.',
+    'Errou alguma coisa? Aperte Ctrl + Z para desfazer. Para corrigir, clique na célula e digite de novo.':
+        'Errou alguma coisa? Aperte Control Z para desfazer. Para corrigir, clique na célula e digite de novo.',
+    'Com os títulos selecionados, clique em N (Negrito) para destacar o texto.':
+        'Com os títulos selecionados, clique no N, de Negrito, para destacar o texto.',
+    'Use o balde de tinta (Cor de Preenchimento) para colorir o fundo das células.':
+        'Use o balde de tinta, que é a Cor de Preenchimento, para colorir o fundo das células.',
+    'Agora selecione os preços e clique em Moeda para mostrar os valores com R$.':
+        'Agora selecione os preços e clique em Moeda, para mostrar os valores em reais.',
+    'Vamos calcular o Total de cada produto, que é a Quantidade vezes o Preço. Clique na célula D2.':
+        'Vamos calcular o total de cada produto, que é a quantidade vezes o preço. Clique na célula D2.',
+    'Toda fórmula começa com o sinal de igual (=). Digite o = primeiro.':
+        'Toda fórmula começa com o sinal de igual. Então, digite o igual primeiro.',
+    'Clique na quantidade (B2), digite * (que é o sinal de vezes) e clique no preço (C2).':
+        'Clique na quantidade, B2. Digite o asterisco, que é o sinal de vezes. E clique no preço, C2.',
+    'Aperte Enter e pronto: o Excel calcula sozinho! 10 vezes R$ 2,50 dá R$ 25,00.':
+        'Aperte Enter e pronto: o Excel calcula sozinho! Dez vezes dois reais e cinquenta dá vinte e cinco reais.',
+    'Estes são os sinais usados nas contas: + soma, - subtrai, * multiplica e / divide.':
+        'Estes são os sinais usados nas contas: o mais soma, o menos subtrai, o asterisco multiplica e a barra divide.',
+    'Repare que o Excel ajusta a fórmula sozinho para cada linha: na linha 3 ela virou =B3*C3.':
+        'Repare que o Excel ajusta a fórmula sozinho para cada linha: na linha três, ela virou B3 vezes C3.',
+    'E se você mudar um número, o total se atualiza na hora. Veja: trocando 10 por 12...':
+        'E se você mudar um número, o total se atualiza na hora. Veja só, trocando dez por doze.',
+    'O Excel também tem funções prontas. A mais usada é a SOMA.': 'O Excel também tem funções prontas. A mais usada é a Soma.',
+    'Vamos somar todos os totais. Primeiro, escreva "Total geral" na célula A6.':
+        'Vamos somar todos os totais. Primeiro, escreva Total geral na célula A6.',
+    'Na célula D6, digite =SOMA( e selecione de D2 até D5 com o mouse. Depois feche com ).':
+        'Na célula D6, digite igual, Soma, abre parênteses. Selecione de D2 até D5 com o mouse, e depois feche o parênteses.',
+    'Aperte Enter: aparece a soma de todos os produtos. D2:D5 quer dizer "de D2 até D5".':
+        'Aperte Enter, e aparece a soma de todos os produtos. Os dois pontos entre D2 e D5 querem dizer: de D2 até D5.',
+    'Dica: o botão AutoSoma (Σ) faz essa mesma soma automaticamente, com um clique só.':
+        'Dica: o botão AutoSoma faz essa mesma soma automaticamente, com um clique só.',
+    'Outras funções muito usadas são MÉDIA, MÁXIMO e MÍNIMO. Elas funcionam do mesmo jeito que a SOMA.':
+        'Outras funções muito usadas são Média, Máximo e Mínimo. Elas funcionam do mesmo jeito que a Soma.',
+    'Clique na setinha de Total e escolha "Classificar do Maior para o Menor".':
+        'Clique na setinha de Total e escolha: Classificar do Maior para o Menor.',
+    'Ctrl + C copia, Ctrl + V cola, Ctrl + X recorta e Ctrl + Z desfaz. No Excel em português, Ctrl + B salva e Ctrl + N deixa em negrito.':
+        'Alguns atalhos úteis: Control C copia, Control V cola, Control X recorta e Control Z desfaz. No Excel em português, Control B salva, e Control N deixa em negrito.',
+    'Recapitulando tudo o que você aprendeu hoje.':
+        'Recapitulando: células, digitação, formatação, fórmulas, funções, filtros e gráficos. Você já sabe o essencial!',
+    'Pratique um pouquinho todo dia e logo você vai estar craque. Boa sorte no trabalho novo!':
+        'Pratique um pouquinho todo dia, e logo você vai estar craque. Boa sorte no trabalho novo!',
+}
+VOICE = 'pt-BR-ThalitaMultilingualNeural'
+AUDIO_DIR = 'audio'
+SR = 24000
+NARR_START = 0.35
+
+
+def narrate(steps):
+    """Gera a narração de cada passo (vozes neurais) e devolve a duração de cada áudio."""
+    import asyncio, hashlib, os
+    import edge_tts
+    os.makedirs(AUDIO_DIR, exist_ok=True)
+    proxy = os.environ.get('HTTPS_PROXY')
+
+    async def one(text, path):
+        for attempt in range(4):
+            try:
+                await edge_tts.Communicate(text, VOICE, rate='-3%', proxy=proxy).save(path)
+                return
+            except Exception as e:  # rede instável: tenta de novo
+                print('tts erro', e, file=sys.stderr)
+                await asyncio.sleep(2 * (attempt + 1))
+        raise RuntimeError('falha no TTS')
+
+    for s in steps:
+        text = SAY.get(s['sub'], s['sub'])
+        h = hashlib.md5((VOICE + text).encode()).hexdigest()[:12]
+        mp3 = f'{AUDIO_DIR}/{h}.mp3'
+        if not os.path.exists(mp3) or os.path.getsize(mp3) == 0:
+            asyncio.run(one(text, mp3))
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', mp3, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'],
+                             capture_output=True, check=True).stdout
+        s['pcm'] = raw
+        s['adur'] = len(raw) / 2 / SR
 
 
 TRANSIENT = dict(highlight=None, callout=None, panel=None, title=None, keys=None, click=None, pressed=None,
@@ -1226,9 +1314,9 @@ def initial_state():
 
 
 def step_duration(step):
-    text_dur = max(3.2, len(step['sub']) / 14.0 + 1.4)
-    act_end = max([a[1] for a in step['acts']] + [0]) + 1.2
-    return step['dur'] or max(text_dur, act_end)
+    act_end = max([a[1] for a in step['acts']] + [0]) + 1.0
+    voice = NARR_START + step.get('adur', 0) + 0.7
+    return max(step['dur'] or 0, act_end, voice, 2.5)
 
 
 def apply_step(step, base, t):
@@ -1265,6 +1353,7 @@ def main():
     srt = sys.argv[2]
     preview = sys.argv[3] if len(sys.argv) > 3 else None
     steps = build_steps()
+    narrate(steps)
     durs = [step_duration(s) for s in steps]
     bases = [initial_state()]
     for s, d in zip(steps, durs):
@@ -1278,7 +1367,7 @@ def main():
         for i, (s, d) in enumerate(zip(steps, durs), 1):
             f.write(f'{i}\n{srt_time(t)} --> {srt_time(t + d - 0.05)}\n')
             f.write('\n'.join(wrap(s['sub'], 25, 1160, 'SemiBold')) + '\n\n')
-            t += d
+            t += int(round(d * FPS)) / FPS
 
     if preview:
         # salva um quadro do meio de cada passo para conferência
@@ -1288,11 +1377,24 @@ def main():
         return
 
     W2, H2 = int(W * S), int(H * S)
+    import numpy as np
+    nframes = sum(int(round(d * FPS)) for d in durs)
+    track = np.zeros(int(nframes / FPS * SR) + SR, dtype=np.int16)
+    t = 0.0
+    for s, d in zip(steps, durs):
+        pcm = np.frombuffer(s['pcm'], dtype=np.int16)
+        i0 = int((t + NARR_START) * SR)
+        track[i0:i0 + len(pcm)] = pcm[:len(track) - i0]
+        t += int(round(d * FPS)) / FPS
+    wav = AUDIO_DIR + '/narracao.raw'
+    track.tobytes() and open(wav, 'wb').write(track.tobytes())
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
                            '-s', f'{W2}x{H2}', '-r', str(FPS), '-i', '-',
-                           '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo',
+                           '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', wav,
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-                           '-c:a', 'aac', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+                           '-af', 'highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000',
+                           '-c:a', 'aac', '-b:a', '160k', '-ac', '2', '-shortest', '-movflags', '+faststart', out],
+                          stdin=subprocess.PIPE)
     global JOB_CTX
     JOB_CTX = (steps, bases)
     jobs = [(i, k / FPS) for i, d in enumerate(durs) for k in range(int(round(d * FPS)))]

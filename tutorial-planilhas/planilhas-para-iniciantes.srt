@@ -1,230 +1,231 @@
 1
-00:00:00,000 --> 00:00:06,779
-Olá! Neste vídeo você vai aprender o básico para usar planilhas no trabalho.
+00:00:00,000 --> 00:00:05,416
+Olá! Vamos aprender o básico para usar planilhas no trabalho.
 
 2
-00:00:06,829 --> 00:00:14,107
+00:00:05,467 --> 00:00:11,819
 Vamos usar o Excel como exemplo, mas quase tudo funciona igual no Google Planilhas.
 
 3
-00:00:14,157 --> 00:00:17,107
+00:00:11,867 --> 00:00:16,083
 Primeiro, vamos conhecer as partes da tela.
 
 4
-00:00:17,157 --> 00:00:24,150
+00:00:16,133 --> 00:00:22,533
 Esta é a tela do Excel. Cada arquivo do Excel é chamado de "pasta de trabalho".
 
 5
-00:00:24,200 --> 00:00:31,264
+00:00:22,600 --> 00:00:29,504
 No topo fica a Faixa de Opções: são os botões para formatar, inserir e calcular.
 
 6
-00:00:31,314 --> 00:00:38,736
+00:00:29,567 --> 00:00:36,879
 Cada guia (Página Inicial, Inserir, Dados...) mostra um conjunto diferente de botões.
 
 7
-00:00:38,786 --> 00:00:43,993
+00:00:36,933 --> 00:00:44,341
 As colunas são identificadas por letras: A, B, C, D...
 
 8
-00:00:44,043 --> 00:00:49,179
+00:00:44,400 --> 00:00:50,104
 E as linhas são identificadas por números: 1, 2, 3...
 
 9
-00:00:49,229 --> 00:00:56,793
+00:00:50,167 --> 00:00:57,503
 Cada quadradinho é uma célula. O nome dela junta a letra da coluna e o número da linha.
 
 10
-00:00:56,843 --> 00:01:02,479
+00:00:57,567 --> 00:01:03,055
 O nome da célula selecionada aparece aqui, na Caixa de Nome.
 
 11
-00:01:02,529 --> 00:01:09,379
+00:01:03,100 --> 00:01:09,188
 Na Barra de Fórmulas você vê e edita o que está dentro da célula selecionada.
 
 12
-00:01:09,429 --> 00:01:17,064
+00:01:09,233 --> 00:01:16,953
 Lá embaixo ficam as abas. Clique no + para criar outra planilha dentro do mesmo arquivo.
 
 13
-00:01:17,114 --> 00:01:20,064
+00:01:17,000 --> 00:01:20,832
 Agora vamos montar uma tabela simples.
 
 14
-00:01:20,114 --> 00:01:25,107
+00:01:20,867 --> 00:01:25,851
 Para digitar, é só clicar em uma célula e escrever.
 
 15
-00:01:25,157 --> 00:01:30,507
+00:01:25,900 --> 00:01:30,692
 Aperte Tab para confirmar e ir para a célula da direita.
 
 16
-00:01:30,557 --> 00:01:36,264
+00:01:30,733 --> 00:01:35,645
 Ou aperte Enter para confirmar e descer para a próxima linha.
 
 17
-00:01:36,314 --> 00:01:45,284
+00:01:35,700 --> 00:01:44,470
 Agora é só preencher os dados de cada produto, linha por linha.
 
 18
-00:01:45,334 --> 00:01:54,470
+00:01:44,533 --> 00:01:52,973
 Repare: textos ficam alinhados à esquerda e números à direita. Assim você sabe que o Excel
 entendeu o número.
 
 19
-00:01:54,520 --> 00:02:01,870
+00:01:53,033 --> 00:01:59,577
 O texto "Calculadora científica" ficou cortado, porque a coluna A é estreita demais.
 
 20
-00:02:01,920 --> 00:02:08,913
+00:01:59,633 --> 00:02:06,225
 Para ajustar, dê dois cliques na divisa entre as letras A e B, lá no cabeçalho.
 
 21
-00:02:08,963 --> 00:02:17,456
+00:02:06,267 --> 00:02:15,379
 Errou alguma coisa? Aperte Ctrl + Z para desfazer. Para corrigir, clique na célula e digite de
 novo.
 
 22
-00:02:17,506 --> 00:02:20,456
+00:02:15,433 --> 00:02:20,249
 Agora vamos deixar a tabela mais bonita e fácil de ler.
 
 23
-00:02:20,506 --> 00:02:26,999
+00:02:20,300 --> 00:02:26,172
 Para selecionar várias células, clique e arraste o mouse por cima delas.
 
 24
-00:02:27,049 --> 00:02:33,613
+00:02:26,233 --> 00:02:32,561
 Com os títulos selecionados, clique em N (Negrito) para destacar o texto.
 
 25
-00:02:33,663 --> 00:02:40,513
+00:02:32,600 --> 00:02:39,264
 Use o balde de tinta (Cor de Preenchimento) para colorir o fundo das células.
 
 26
-00:02:40,563 --> 00:02:47,270
+00:02:39,300 --> 00:02:45,436
 Agora selecione os preços e clique em Moeda para mostrar os valores com R$.
 
 27
-00:02:47,320 --> 00:02:54,813
+00:02:45,500 --> 00:02:52,860
 Agora a parte mais importante: as fórmulas. É aqui que o Excel faz as contas por você.
 
 28
-00:02:54,863 --> 00:03:02,927
+00:02:52,900 --> 00:03:00,884
 Vamos calcular o Total de cada produto, que é a Quantidade vezes o Preço. Clique na célula
 D2.
 
 29
-00:03:02,977 --> 00:03:09,041
+00:03:00,933 --> 00:03:07,429
 Toda fórmula começa com o sinal de igual (=). Digite o = primeiro.
 
 30
-00:03:09,091 --> 00:03:16,441
+00:03:07,467 --> 00:03:16,651
 Clique na quantidade (B2), digite * (que é o sinal de vezes) e clique no preço (C2).
 
 31
-00:03:16,491 --> 00:03:23,341
+00:03:16,700 --> 00:03:25,644
 Aperte Enter e pronto: o Excel calcula sozinho! 10 vezes R$ 2,50 dá R$ 25,00.
 
 32
-00:03:23,391 --> 00:03:30,599
+00:03:25,700 --> 00:03:34,284
 Estes são os sinais usados nas contas: + soma, - subtrai, * multiplica e / divide.
 
 33
-00:03:30,649 --> 00:03:38,070
+00:03:34,333 --> 00:03:40,685
 Para repetir a fórmula nas outras linhas, use o quadradinho verde no canto da célula.
 
 34
-00:03:38,120 --> 00:03:44,899
+00:03:40,733 --> 00:03:47,349
 Clique nele e arraste para baixo. A fórmula é copiada para as outras linhas.
 
 35
-00:03:44,949 --> 00:03:52,656
+00:03:47,400 --> 00:03:55,912
 Repare que o Excel ajusta a fórmula sozinho para cada linha: na linha 3 ela virou =B3*C3.
 
 36
-00:03:52,706 --> 00:03:59,984
+00:03:55,967 --> 00:04:03,687
 E se você mudar um número, o total se atualiza na hora. Veja: trocando 10 por 12...
 
 37
-00:04:00,034 --> 00:04:03,184
+00:04:03,733 --> 00:04:09,557
 O Excel também tem funções prontas. A mais usada é a SOMA.
 
 38
-00:04:03,234 --> 00:04:09,870
+00:04:09,600 --> 00:04:16,720
 Vamos somar todos os totais. Primeiro, escreva "Total geral" na célula A6.
 
 39
-00:04:09,920 --> 00:04:17,341
+00:04:16,767 --> 00:04:28,087
 Na célula D6, digite =SOMA( e selecione de D2 até D5 com o mouse. Depois feche com ).
 
 40
-00:04:17,391 --> 00:04:24,670
+00:04:28,133 --> 00:04:38,853
 Aperte Enter: aparece a soma de todos os produtos. D2:D5 quer dizer "de D2 até D5".
 
 41
-00:04:24,720 --> 00:04:31,856
+00:04:38,900 --> 00:04:45,756
 Dica: o botão AutoSoma (Σ) faz essa mesma soma automaticamente, com um clique só.
 
 42
-00:04:31,906 --> 00:04:40,184
+00:04:45,800 --> 00:04:53,952
 Outras funções muito usadas são MÉDIA, MÁXIMO e MÍNIMO. Elas funcionam do mesmo jeito
 que a SOMA.
 
 43
-00:04:40,234 --> 00:04:43,184
+00:04:54,000 --> 00:04:58,744
 Com muitos dados, é útil ordenar e filtrar a tabela.
 
 44
-00:04:43,234 --> 00:04:48,184
+00:04:58,800 --> 00:05:03,550
 Selecione a tabela e clique na guia Dados.
 
 45
-00:04:48,234 --> 00:04:53,870
+00:05:03,600 --> 00:05:09,544
 Clique em Filtro. Aparecem setinhas nos títulos das colunas.
 
 46
-00:04:53,920 --> 00:05:00,484
+00:05:09,600 --> 00:05:15,328
 Clique na setinha de Total e escolha "Classificar do Maior para o Menor".
 
 47
-00:05:00,534 --> 00:05:06,884
+00:05:15,367 --> 00:05:21,455
 Pronto! Agora os produtos estão em ordem, do maior total para o menor.
 
 48
-00:05:06,934 --> 00:05:15,427
+00:05:21,500 --> 00:05:29,268
 A setinha também deixa você escolher só os itens que quer ver. Para tirar, clique em Filtro de
 novo.
 
 49
-00:05:15,477 --> 00:05:18,427
+00:05:29,333 --> 00:05:34,053
 Um gráfico ajuda a enxergar os números de um jeito visual.
 
 50
-00:05:18,477 --> 00:05:25,899
+00:05:34,100 --> 00:05:40,476
 Com a tabela selecionada, vá na guia Inserir e escolha um gráfico, como o de Colunas.
 
 51
-00:05:25,949 --> 00:05:32,727
+00:05:40,533 --> 00:05:47,365
 O gráfico aparece na hora. E se os números mudarem, ele se atualiza sozinho.
 
 52
-00:05:32,777 --> 00:05:35,727
+00:05:47,400 --> 00:05:52,120
 Para terminar: como salvar e alguns atalhos úteis.
 
 53
-00:05:35,777 --> 00:05:44,556
+00:05:52,167 --> 00:06:01,447
 Salve sempre! No Excel, clique em Arquivo e depois em Salvar. No Google Planilhas, tudo é
 salvo sozinho.
 
 54
-00:05:44,606 --> 00:05:51,056
-Estes atalhos de teclado vão te ajudar muito no dia a dia.
+00:06:01,500 --> 00:06:15,748
+Ctrl + C copia, Ctrl + V cola, Ctrl + X recorta e Ctrl + Z desfaz. No Excel em português, Ctrl + B
+salva e Ctrl + N deixa em negrito.
 
 55
-00:05:51,106 --> 00:05:59,056
+00:06:15,800 --> 00:06:26,232
 Recapitulando tudo o que você aprendeu hoje.
 
 56
-00:05:59,106 --> 00:06:05,056
+00:06:26,267 --> 00:06:33,387
 Pratique um pouquinho todo dia e logo você vai estar craque. Boa sorte no trabalho novo!
 
